@@ -1,0 +1,1 @@
+window.ONDAS_CONFIG={url:"https://SEU-PROJETO.supabase.co",key:"sb_publishable_SUA_CHAVE"};
